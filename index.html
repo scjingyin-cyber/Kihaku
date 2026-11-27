@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kihaku_Shizuko</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400&family=Outfit:wght@200;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="0">
+  <canvas id="gl"></canvas>
+  <div id="vignette"></div>
+
+  <main>
+    <!-- 01 主页：图片粒子云 -->
+    <section class="page" id="page-hero">
+      <div class="hero-text">
+        <h1 id="hero-title">Kihaku_Shizuko</h1>
+      </div>
+    </section>
+
+    <!-- 02 联系方式 -->
+    <section class="page" id="page-contact">
+      <div class="contact-panel">
+        <h2>联系我</h2>
+        <ul class="contact-list" id="contact-list"></ul>
+      </div>
+    </section>
+
+    <!-- 03 作品 -->
+    <section class="page" id="page-works">
+      <div id="start-screen">
+        <div class="tap-text">TAP TO START</div>
+        <div class="tap-sub">PRESS ANY BUTTON</div>
+      </div>
+
+      <div id="drum-stage"><div id="drum-tilt"><div id="drum"></div></div></div>
+
+      <div id="list-stage">
+        <div class="list-head">
+          <span class="kicker">03 // ALL WORKS</span>
+          <button id="list-back">返回滚筒 ⟲</button>
+        </div>
+        <div id="list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast"></div>
+
+  <script src="assets/hero-data.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
